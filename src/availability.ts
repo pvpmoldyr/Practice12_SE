@@ -46,7 +46,9 @@ export function checkAvailability(
   // AC2: Reject bookings longer than the maximum booking length
   const duration = end - start;
   if (duration > MAX_BOOKING_MINUTES) {
-    reasons.push(`Booking duration is ${duration} min — maximum allowed is ${MAX_BOOKING_MINUTES} min.`);
+    reasons.push(
+      `Booking duration is ${duration} min — maximum allowed is ${MAX_BOOKING_MINUTES} min. Please shorten the booking to ${MAX_BOOKING_MINUTES} min or less.`,
+    );
   }
 
   // AC3: Reject when room is blocked

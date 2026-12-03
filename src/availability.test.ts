@@ -188,7 +188,7 @@ describe('regression - named cases with exact reasons', () => {
     const result = checkAvailability(makeRoom(), 720, 841, CURRENT_TIME);
     expect(result.decision).toBe('unavailable');
     expect(result.reasons).toEqual([
-      'Booking duration is 121 min — maximum allowed is 120 min.',
+      'Booking duration is 121 min — maximum allowed is 120 min. Please shorten the booking to 120 min or less.',
     ]);
   });
 
